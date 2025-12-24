@@ -63,6 +63,14 @@
 
 ### 项目设置
 
+在开始贡献代码之前，您需要设置本地开发环境。请参阅我们的[本地开发指南](./DEVELOPMENT.md)获取完整的设置说明，包括：
+
+- 系统要求和前置条件
+- 后端和前端环境配置
+- 开发调试技巧
+- 代码质量检查
+- 常见问题解答
+
 ### PR 提交流程
 
 1. Fork 本仓库
@@ -75,11 +83,13 @@
 
 #### 前端
 
-关于前端服务的设置，请参考 `web/README.md` 文件中的[详细指南](https://github.com/langgenius/dify/blob/main/web/README.md)。该文档提供了帮助你正确配置前端环境的详细说明。
+关于前端服务的详细设置说明，请参考我们的[本地开发指南](./DEVELOPMENT.md#第三步配置前端服务)或 `web/README.md` 文件中的[详细指南](../../web/README.md)。
+
+**测试**：所有 React 组件必须有全面的测试覆盖。详见 [web/testing/testing.md](../../web/testing/testing.md) 了解前端测试规范。
 
 #### 后端
 
-关于后端服务的设置，请参考 `api/README.md` 文件中的[详细说明](https://github.com/langgenius/dify/blob/main/api/README.md)。该文档包含了帮助你顺利运行后端的步骤说明。
+关于后端服务的详细设置说明，请参考我们的[本地开发指南](./DEVELOPMENT.md#第二步配置后端服务)或 `api/README.md` 文件中的[详细说明](../../api/README.md)。
 
 #### 其他注意事项
 
